@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LivrExpress | Service de Livraison Ultra-Rapide à Dakar</title>
+    <meta name="description" content="LivrExpress est le service de livraison ultra-rapide de colis à Dakar. Livraison sécurisée en moins d'une heure pour particuliers et e-commerçants. Commandez dès maintenant !">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="LivrExpress | Service de Livraison Ultra-Rapide à Dakar">
+    <meta property="og:description" content="Faites livrer vos colis et commandes e-commerce partout à Dakar en moins d'une heure. Service professionnel, fiable et traçable en temps réel.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.livrexpress.sn">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- ==========================================================================
+         HEADER / NAVBAR
+         ========================================================================== -->
+    <header class="navbar" id="main-header">
+        <div class="container nav-container">
+            <a href="#" class="logo" id="nav-logo">
+                <i data-lucide="zap" style="color: var(--primary); fill: var(--primary);"></i>
+                LivrExpress<span class="logo-dot">.</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-navigation-menu">
+                <a href="#" class="nav-link active" id="link-accueil">Accueil</a>
+                <a href="#comment-ca-marche" class="nav-link" id="link-how-it-works">Comment ça marche</a>
+                <a href="#tarifs" class="nav-link" id="link-pricing">Tarifs</a>
+                <a href="#temoignages" class="nav-link" id="link-testimonials">Témoignages</a>
+                <a href="#" class="nav-link btn-contact-trigger" id="link-contacts">Nous contacter</a>
+            </nav>
+            
+            <div class="nav-cta" id="nav-call-to-action">
+                <a href="#tarifs" class="btn btn-primary btn-cta" id="nav-btn-order">Commander</a>
+                <button class="nav-toggle" id="nav-menu-toggle" aria-label="Ouvrir le menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================================================
+         MAIN CONTENT
+         ========================================================================== -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section class="hero" id="accueil">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <i data-lucide="sparkles" style="width: 16px; height: 16px;"></i>
+                        <span>N°1 de la livraison express à Dakar</span>
+                    </div>
+                    <h1 class="hero-title">Vos colis livrés à Dakar en <span>un éclair</span></h1>
+                    <p class="hero-description">
+                        LivrExpress assure la livraison ultra-rapide de vos colis, plis et commandes e-commerce partout à Dakar et sa banlieue. Sûr, traçable et efficace.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#tarifs" class="btn btn-primary" id="hero-btn-primary">
+                            <i data-lucide="bike"></i>
+                            Demander un coursier
+                        </a>
+                        <a href="#comment-ca-marche" class="btn btn-secondary" id="hero-btn-secondary">
+                            En savoir plus
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">45m</span>
+                            <span class="stat-label">Temps moyen</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">10k+</span>
+                            <span class="stat-label">Colis livrés</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">99.8%</span>
+                            <span class="stat-label">Clients satisfaits</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-bg"></div>
+                    <img src="assets/hero.png" alt="Coursier LivrExpress à Dakar" class="hero-illustration" id="hero-img-illustration" width="550" height="550">
+                </div>
+            </div>
+        </section>
+
+        <!-- Comment ça marche Section -->
+        <section class="section how-it-works" id="comment-ca-marche">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Simplicité</span>
+                    <h2 class="section-title">Comment ça marche ?</h2>
+                    <p class="section-subtitle">Faites livrer vos plis et marchandises en 3 étapes simples et rapides, sans quitter votre bureau ou votre maison.</p>
+                </div>
+                
+                <div class="steps-grid">
+                    <!-- Etape 1 -->
+                    <div class="step-card" id="step-one">
+                        <div class="step-badge">1</div>
+                        <div class="step-icon-wrapper">
+                            <i data-lucide="edit-3" style="width: 36px; height: 36px;"></i>
+                        </div>
+                        <h3 class="step-title">Préparez votre colis</h3>
+                        <p class="step-desc">Renseignez les adresses de départ et d'arrivée ainsi que les détails de l'envoi en quelques clics.</p>
+                    </div>
+                    
+                    <!-- Etape 2 -->
+                    <div class="step-card" id="step-two">
+                        <div class="step-badge">2</div>
+                        <div class="step-icon-wrapper">
+                            <i data-lucide="truck" style="width: 36px; height: 36px;"></i>
+                        </div>
+                        <h3 class="step-title">Le coursier récupère</h3>
+                        <p class="step-desc">Un coursier professionnel se présente à votre adresse en moins de 15 minutes pour prendre en charge le colis.</p>
+                    </div>
+                    
+                    <!-- Etape 3 -->
+                    <div class="step-card" id="step-three">
+                        <div class="step-badge">3</div>
+                        <div class="step-icon-wrapper">
+                            <i data-lucide="check-circle" style="width: 36px; height: 36px;"></i>
+                        </div>
+                        <h3 class="step-title">Livré et confirmé</h3>
+                        <p class="step-desc">Le destinataire reçoit son colis sous 1 heure maximum. Vous recevez instantanément un SMS de confirmation de livraison.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tarifs Section -->
+        <section class="section pricing" id="tarifs">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Tarification</span>
+                    <h2 class="section-title">Des tarifs simples & transparents</h2>
+                    <p class="section-subtitle">Choisissez la formule de livraison qui correspond le mieux à l'urgence de vos envois à Dakar.</p>
+                </div>
+                
+                <div class="pricing-grid">
+                    <!-- Option 1 -->
+                    <div class="price-card" id="price-card-standard">
+                        <div class="price-header">
+                            <h3 class="price-name">Standard</h3>
+                            <p class="price-desc">Idéal pour les envois réguliers non urgents.</p>
+                            <div class="price-amount">
+                                <span class="price-val">6 500</span>
+                                <span class="price-unit">FCFA</span>
+                            </div>
+                        </div>
+                        <div class="price-features">
+                            <div class="feature-item">
+                                <i data-lucide="check" style="width: 18px; height: 18px;"></i>
+                                <span>Livraison sous 3 heures</span>
+                            </div>
+                            <div class="feature-item">
+                                <i data-lucide="check" style="width: 18px; height: 18px;"></i>
+                                <span>Dakar Centre & Proche Banlieue</span>
+                            </div>
+                            <div class="feature-item">
+                                <i data-lucide="check" style="width: 18px; height: 18px;"></i>
+                                <span>Poids maximum : 3 kg</span>
+                            </div>
+                            <div class="feature-item disabled">
+                                <i data-lucide="x" style="width: 18px; height: 18px;"></i>
+                                <span>Paiement à la livraison (COD)</span>
+                            </div>
+                            <div class="feature-item disabled">
+                                <i data-lucide="x" style="width: 18px; height: 18px;"></i>
+                                <span>Support dédié prioritaire</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-secondary price-cta" id="btn-pricing-standard">Choisir l'offre</button>
+                    </div>
+                    
+                    <!-- Option 2 (Popular) -->
+                    <div class="price-card popular" id="price-card-ultra">
+                        <span class="popular-badge">Recommandé</span>
+                        <div class="price-header">
+                            <h3 class="price-name">Express</h3>
+                            <p class="price-desc">Pour vos livraisons critiques en temps réel.</p>
+                            <div class="price-amount">
+                                <span class="price-val">10 500</span>
+                                <span class="price-unit">FCFA</span>
+                            </div>
+                        </div>
+                        <div class="price-features">
+                            <div class="feature-item">
+                                <i data-lucide="check" style="width: 18px; height: 18px;"></i>
+                                <strong>Livraison en 1h max</strong>
+                            </div>
+                            <div class="feature-item">
+                                <i data-lucide="check" style="width: 18px; height: 18px;"></i>
+                                <span>Tout Dakar & Grande Banlieue</span>
+                            </div>
+                            <div class="feature-item">
+                                <i data-lucide="check" style="width: 18px; height: 18px;"></i>
+                                <span>Poids maximum : 5 kg</span>
+                            </div>
+                            <div class="feature-item">
+                                <i data-lucide="check" style="width: 18px; height: 18px;"></i>
+                                <span>Paiement à la livraison inclus</span>
+                            </div>
+                            <div class="feature-item disabled">
+                                <i data-lucide="x" style="width: 18px; height: 18px;"></i>
+                                <span>Gestionnaire de compte dédié</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary price-cta" id="btn-pricing-ultra">Choisir l'offre</button>
+                    </div>
+                    
+                    <!-- Option 3 -->
+                    <div class="price-card" id="price-card-business">
+                        <div class="price-header">
+                            <h3 class="price-name">Business</h3>
+                            <p class="price-desc">Solutions sur mesure pour votre entreprise.</p>
+                            <div class="price-amount">
+                                <span class="price-val" style="font-size: 2.25rem;">Sur devis</span>
+                            </div>
+                        </div>
+                        <div class="price-features">
+                            <div class="feature-item">
+                                <i data-lucide="check" style="width: 18px; height: 18px;"></i>
+                                <span>Volume de livraisons sur mesure</span>
+                            </div>
+                            <div class="feature-item">
+                                <i data-lucide="check" style="width: 18px; height: 18px;"></i>
+                                <span>Facturation mensuelle flexible</span>
+                            </div>
+                            <div class="feature-item">
+                                <i data-lucide="check" style="width: 18px; height: 18px;"></i>
+                                <span>API d'intégration pour e-commerce</span>
+                            </div>
+                            <div class="feature-item">
+                                <i data-lucide="check" style="width: 18px; height: 18px;"></i>
+                                <span>Coursiers dédiés sur demande</span>
+                            </div>
+                            <div class="feature-item">
+                                <i data-lucide="check" style="width: 18px; height: 18px;"></i>
+                                <strong>Support grand compte 24/7</strong>
+                            </div>
+                        </div>
+                        <button class="btn btn-secondary price-cta btn-contact-trigger" id="btn-pricing-business">Nous contacter</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Témoignages Section -->
+        <section class="section testimonials" id="temoignages">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Retours clients</span>
+                    <h2 class="section-title">Ce que disent nos clients</h2>
+                    <p class="section-subtitle">Découvrez les retours d'expérience des entreprises et particuliers de Dakar qui nous font confiance.</p>
+                </div>
+                
+                <div class="testimonials-grid">
+                    <!-- Témoignage 1 -->
+                    <div class="testimonial-card" id="testimonial-one">
+                        <div class="testimonial-top">
+                            <div class="rating">
+                                <i data-lucide="star" style="width: 16px; height: 16px; fill: #fbbf24;"></i>
+                                <i data-lucide="star" style="width: 16px; height: 16px; fill: #fbbf24;"></i>
+                                <i data-lucide="star" style="width: 16px; height: 16px; fill: #fbbf24;"></i>
+                                <i data-lucide="star" style="width: 16px; height: 16px; fill: #fbbf24;"></i>
+                                <i data-lucide="star" style="width: 16px; height: 16px; fill: #fbbf24;"></i>
+                            </div>
+                            <div class="testimonial-text">
+                                <p>Grâce à LivrExpress, notre boutique en ligne a doublé son taux de satisfaction client. Les livraisons se font toujours dans l'heure !</p>
+                            </div>
+                        </div>
+                        <div class="user-profile">
+                            <div class="user-avatar" id="avatar-awa">AD</div>
+                            <div class="user-info">
+                                <h4 class="user-info-name">Awa Diop</h4>
+                                <span class="user-info-role">Fondatrice de Wax&Style</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Témoignage 2 -->
+                    <div class="testimonial-card" id="testimonial-two">
+                        <div class="testimonial-top">
+                            <div class="rating">
+                                <i data-lucide="star" style="width: 16px; height: 16px; fill: #fbbf24;"></i>
+                                <i data-lucide="star" style="width: 16px; height: 16px; fill: #fbbf24;"></i>
+                                <i data-lucide="star" style="width: 16px; height: 16px; fill: #fbbf24;"></i>
+                                <i data-lucide="star" style="width: 16px; height: 16px; fill: #fbbf24;"></i>
+                                <i data-lucide="star" style="width: 16px; height: 16px; fill: #fbbf24;"></i>
+                            </div>
+                            <div class="testimonial-text">
+                                <p>Service d'une fiabilité remarquable. Les coursiers sont courtois et le suivi en temps réel est un vrai plus à Dakar.</p>
+                            </div>
+                        </div>
+                        <div class="user-profile">
+                            <div class="user-avatar" id="avatar-moussa">MN</div>
+                            <div class="user-info">
+                                <h4 class="user-info-name">Moussa Ndiaye</h4>
+                                <span class="user-info-role">Directeur Logistique, SenTech</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Témoignage 3 -->
+                    <div class="testimonial-card" id="testimonial-three">
+                        <div class="testimonial-top">
+                            <div class="rating">
+                                <i data-lucide="star" style="width: 16px; height: 16px; fill: #fbbf24;"></i>
+                                <i data-lucide="star" style="width: 16px; height: 16px; fill: #fbbf24;"></i>
+                                <i data-lucide="star" style="width: 16px; height: 16px; fill: #fbbf24;"></i>
+                                <i data-lucide="star" style="width: 16px; height: 16px; fill: #fbbf24;"></i>
+                                <i data-lucide="star" style="width: 16px; height: 16px; fill: #fbbf24;"></i>
+                            </div>
+                            <div class="testimonial-text">
+                                <p>J'avais un document important à envoyer au Plateau en urgence. Livré en 35 minutes chrono ! Je recommande les yeux fermés.</p>
+                            </div>
+                        </div>
+                        <div class="user-profile">
+                            <div class="user-avatar" id="avatar-fatou">FS</div>
+                            <div class="user-info">
+                                <h4 class="user-info-name">Fatou Sall</h4>
+                                <span class="user-info-role">Consultante RH Indépendante</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section class="cta-section" id="commander">
+            <div class="container">
+                <div class="cta-wrapper">
+                    <h2 class="cta-title">Prêt à envoyer votre premier colis ?</h2>
+                    <p class="cta-desc">Inscrivez-vous dès aujourd'hui ou réservez un coursier en quelques secondes sans engagement.</p>
+                    <div class="cta-buttons">
+                        <a href="#tarifs" class="btn btn-white" id="cta-btn-white">
+                            <i data-lucide="zap" style="color: var(--primary);"></i>
+                            Commencer maintenant
+                        </a>
+                        <a href="#contacts" class="btn btn-secondary" style="background:transparent; color:white; border-color:rgba(255,255,255,0.4);" id="cta-btn-secondary">
+                            Contacter le support
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==========================================================================
+         FOOTER
+         ========================================================================== -->
+    <footer class="footer" id="contacts">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Brand -->
+                <div class="footer-brand" id="footer-branding">
+                    <a href="#" class="logo">
+                        <i data-lucide="zap" style="color: var(--primary); fill: var(--primary);"></i>
+                        LivrExpress<span class="logo-dot">.</span>
+                    </a>
+                    <p class="footer-desc">Le service de livraison le plus rapide, transparent et fiable de la capitale sénégalaise.</p>
+                    <div class="social-links" id="footer-socials">
+                        <a href="#" class="social-link" aria-label="Suivre sur Facebook" id="social-facebook"><i data-lucide="facebook"></i></a>
+                        <a href="#" class="social-link" aria-label="Suivre sur Instagram" id="social-instagram"><i data-lucide="instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="Suivre sur Twitter/X" id="social-twitter"><i data-lucide="twitter"></i></a>
+                        <a href="#" class="social-link" aria-label="Suivre sur LinkedIn" id="social-linkedin"><i data-lucide="linkedin"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Quick links -->
+                <div class="footer-nav" id="footer-navigation">
+                    <h3 class="footer-title">Navigation</h3>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link" id="footer-link-accueil">Accueil</a>
+                        <a href="#comment-ca-marche" class="footer-link" id="footer-link-how">Comment ça marche</a>
+                        <a href="#tarifs" class="footer-link" id="footer-link-rates">Tarifs</a>
+                        <a href="#temoignages" class="footer-link" id="footer-link-reviews">Témoignages</a>
+                    </div>
+                </div>
+                
+                <!-- Contacts info -->
+                <div class="footer-contact-info" id="footer-contacts-section">
+                    <h3 class="footer-title">Contactez-nous</h3>
+                    <address class="footer-contacts">
+                        <div class="contact-item">
+                            <i data-lucide="map-pin"></i>
+                            <div class="contact-text">
+                                <strong>Adresse</strong>
+                                Avenue Cheikh Anta Diop, Dakar, Sénégal
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="phone"></i>
+                            <div class="contact-text">
+                                <strong>Téléphone</strong>
+                                +221 33 824 00 00
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="mail"></i>
+                            <div class="contact-text">
+                                <strong>E-mail</strong>
+                                contact@livrexpress.sn
+                            </div>
+                        </div>
+                    </address>
+                </div>
+            </div>
+            
+            <!-- Bottom Footer bar -->
+            <div class="footer-bottom" id="footer-bottom-bar">
+                <p class="copyright">&copy; 2026 LivrExpress. Tous droits réservés.</p>
+                <div class="footer-legal">
+                    <a href="#" class="legal-link" id="legal-privacy">Confidentialité</a>
+                    <a href="#" class="legal-link" id="legal-terms">CGU</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Contact Modal -->
+    <div class="modal-overlay" id="contact-modal">
+        <div class="modal-card">
+            <button class="modal-close" id="modal-close-btn" aria-label="Fermer">
+                <i data-lucide="x"></i>
+            </button>
+            <div class="modal-header">
+                <h2 class="modal-title">Contactez LivrExpress</h2>
+                <p class="modal-subtitle">Une question ? Un besoin sur mesure ? Envoyez-nous un message et nous vous répondrons dans les plus brefs délais.</p>
+            </div>
+            <form class="modal-form" id="modal-contact-form">
+                <div class="form-group">
+                    <label for="contact-name">Nom complet</label>
+                    <input type="text" id="contact-name" name="name" placeholder="Ex: Amadou Diop" required>
+                </div>
+                <div class="form-group">
+                    <label for="contact-email">Adresse e-mail</label>
+                    <input type="email" id="contact-email" name="email" placeholder="Ex: amadou@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="contact-phone">Numéro de téléphone</label>
+                    <input type="tel" id="contact-phone" name="phone" placeholder="Ex: +221 77 000 00 00" required>
+                </div>
+                <div class="form-group">
+                    <label for="contact-subject">Objet de la demande</label>
+                    <select id="contact-subject" name="subject">
+                        <option value="devis">Demande de devis (Offre Business sur mesure)</option>
+                        <option value="information">Demande d'informations</option>
+                        <option value="partenariat">Partenariat</option>
+                        <option value="autre">Autre</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="contact-message">Message</label>
+                    <textarea id="contact-message" name="message" rows="4" placeholder="Votre message..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary form-submit-btn">
+                    <i data-lucide="send"></i>
+                    Envoyer le message
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
